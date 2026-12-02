@@ -2632,3 +2632,7 @@ html.js .fq-p.on .fq-big{animation:fqbig .7s cubic-bezier(.2,.7,.2,1) both}
 @media (prefers-reduced-motion:reduce){html.js .fq-p.on .fq-in>*{animation:none!important}}
 .fq-big{top:auto;bottom:-34px;right:22px}
 .fq-in h3{max-width:none;padding-right:8px}
+.ab-hero .phero-bg img{object-position:50% 62%}
+@media (max-width:700px){.ab-hero .phero-bg img{object-position:60% 62%!important}}
+@media (min-width:901px){.ab-hero .phero-bg img{transform:scale(1.22);transform-origin:0% 72%}}
+.ab-hero .phero-bg .ptag{z-index:2}
