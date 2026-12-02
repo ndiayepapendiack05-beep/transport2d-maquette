@@ -2818,3 +2818,24 @@ html.js .hz-track.in .hz-s ul li::before{animation:hzdash .5s ease calc(var(--t)
 @media (min-width:1024px){.hz .wrap{grid-template-columns:minmax(0,270px) minmax(0,1fr);gap:44px}.hz-steps{gap:20px}.hz .hse4-head h2{font-size:clamp(28px,2.5vw,36px)}}
 @media (min-width:1024px) and (max-width:1180px){.hz .wrap{grid-template-columns:minmax(0,220px) minmax(0,1fr);gap:32px}.hz-steps{gap:16px}.hz .hse4-head h2{font-size:28px}}
 @media (max-width:360px){.hz-ph h3{font-size:15px}.hz-ph{gap:8px}.hz-n{font-size:20px}}
+
+/* ===== Apparitions plus rapides (contenu visible plus tôt au défilement) ===== */
+html.js [data-r]{transform:translateY(10px);transition:opacity .4s ease,transform .45s ease}
+html.js [data-r].in{transform:none}
+.fm2-grid .fm2-c:nth-child(1){--d:0ms}.fm2-grid .fm2-c:nth-child(2){--d:70ms}.fm2-grid .fm2-c:nth-child(3){--d:140ms}.fm2-grid .fm2-c:nth-child(4){--d:210ms}.fm2-grid .fm2-c:nth-child(5){--d:280ms}
+@media (max-width:860px){.fm2-grid .fm2-c:nth-child(n){--d:0ms}.fm2-grid .fm2-c:nth-child(even){--d:60ms}}
+html.js .fm2-c[data-r]:not(.in){translate:0 36px}
+html.js .fm2-c[data-r].in{animation:fm2RiseQ .6s cubic-bezier(.2,.75,.2,1) var(--d,0ms) both}
+@keyframes fm2RiseQ{from{opacity:0;translate:0 36px}to{opacity:1;translate:0 0}}
+html.js .fm2-c[data-r].in .fm2-lv i::after{animation-delay:calc(var(--d,0ms) + 300ms + var(--k,0) * 80ms)}
+html.js .bento .bt[data-r]{transform:translateY(18px) scale(.97);transition:opacity .45s ease,transform .5s cubic-bezier(.2,.75,.2,1)}
+html.js .bento .bt[data-r].in{transform:none}
+html.js .eq-roles li[data-r]{transform:translateX(20px)}
+html.js .eq-roles li[data-r].in{transform:none}
+.hz-s:nth-child(1){--t:0s}.hz-s:nth-child(2){--t:.5s}.hz-s:nth-child(3){--t:1s}
+html.js .hz-track.in .hz-fill{animation-duration:1.5s;animation-delay:0s}
+html.js .hz-track.in .hz-dot{animation-delay:var(--t)}
+html.js .hz-track.in .hz-ph>span,html.js .hz-track.in .hz-ph h3{animation-duration:.4s;animation-delay:calc(var(--t) + .05s)}
+html.js .hz-track.in .hz-s ul li{animation-duration:.4s;animation-delay:calc(var(--t) + .15s + var(--k,0) * .08s)}
+html.js .hz-track.in .hz-s ul li::before{animation-duration:.4s;animation-delay:calc(var(--t) + .25s + var(--k,0) * .08s)}
+@media (prefers-reduced-motion:reduce){html.js [data-r]{opacity:1;transform:none;transition:none}html.js .fm2-c[data-r],html.js .fm2-c[data-r]:not(.in){opacity:1;translate:none;animation:none}html.js .bento .bt[data-r],html.js .eq-roles li[data-r]{transform:none}html.js .hz-track .hz-fill,html.js .hz-track .hz-dot,html.js .hz-track .hz-ph>span,html.js .hz-track .hz-ph h3,html.js .hz-track .hz-s ul li,html.js .hz-track .hz-s ul li::before{animation:none!important;opacity:1!important;transform:none!important}}

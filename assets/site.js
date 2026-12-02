@@ -70,10 +70,10 @@
       if (!el.hasAttribute('data-replay')) el.querySelectorAll('[data-count]').forEach(function (c) { count(c); });
       io.unobserve(el);
     });
-  }, { rootMargin: '0px 0px -8% 0px', threshold: 0.12 });
+  }, { rootMargin: '0px 0px 15% 0px', threshold: 0 });
   d.querySelectorAll('[data-r]').forEach(function (el) {
     var sib = el.parentElement ? Array.prototype.indexOf.call(el.parentElement.children, el) : 0;
-    if (sib > 0 && sib < 6) el.style.transitionDelay = (sib * 70) + 'ms';
+    if (sib > 0 && sib < 5) el.style.transitionDelay = (sib * 45) + 'ms';
     io.observe(el);
   });
 
