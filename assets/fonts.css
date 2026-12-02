@@ -1,0 +1,14 @@
+/* Polices pilotées par variables (choix final : General Sans).
+   Police retenue = piste I « Net et pro » : General Sans (Fontshare) partout. */
+:root{
+  --fh:"General Sans",system-ui,-apple-system,"Segoe UI",sans-serif;
+  --fb:"General Sans",system-ui,-apple-system,"Segoe UI",sans-serif;
+  --fn:var(--fh);
+  --wh:600;--wn:600;--lsh:-.025em;--lsn:-.035em;--sth:normal;--fsb:16.5px
+}
+body{font-family:var(--fb);font-size:var(--fsb)}
+button,input,select,textarea{font-family:inherit}
+h1,h2,h3,.pb-title,.s3-body strong,.tm-c h3,.dv-fhead strong,.s2-list strong,.tm2-list h3{font-family:var(--fh);font-weight:var(--wh);letter-spacing:var(--lsh);font-stretch:var(--sth)}
+h1{line-height:1.04}
+.g2-figs .n,.stat .n,.s2-list .n,.tm2-list .n{font-family:var(--fn);font-weight:var(--wn);letter-spacing:var(--lsn);font-stretch:var(--sth);font-variant-numeric:lining-nums tabular-nums}
+.s3-n,.tm-n{font-family:var(--fb);font-weight:700}
